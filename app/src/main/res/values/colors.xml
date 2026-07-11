@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand palette - customize freely for your group's identity -->
+    <color name="colorPrimary">#1565C0</color>
+    <color name="colorPrimaryDark">#0D47A1</color>
+    <color name="colorAccent">#FF6F00</color>
+    <color name="colorBackground">#FFFFFF</color>
+    <color name="colorSurface">#F5F5F5</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorRoadHazard">#FF6F00</color>
+    <color name="colorEnvironmentalHazard">#0288D1</color>
+    <color name="avatar1">#1565C0</color>
+    <color name="avatar2">#FF6F00</color>
+    <color name="avatar3">#2E7D32</color>
+    <color name="dividerColor">#1F000000</color>
+</resources>

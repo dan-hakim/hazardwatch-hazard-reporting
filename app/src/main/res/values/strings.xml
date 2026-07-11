@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">HazardWatch</string>
+    <string name="splash_tagline">Community-powered hazard alerts</string>
+
+    <!-- Main screen -->
+    <string name="welcome_title">Welcome to HazardWatch</string>
+    <string name="welcome_message">What name should we show on your hazard reports?</string>
+    <string name="hint_your_name">Your name</string>
+    <string name="action_save">Save</string>
+    <string name="action_toggle_theme">Toggle Day / Night</string>
+    <string name="location_permission_denied">Location permission is needed to show your position on the map.</string>
+    <string name="error_loading_hazards">Couldn\'t load hazard reports: %1$s</string>
+    <string name="legend_road">Road Hazard</string>
+    <string name="legend_environmental">Environmental Hazard</string>
+    <string name="legend_title">Legend</string>
+
+    <!-- Report hazard screen -->
+    <string name="label_category">Hazard Category</string>
+    <string name="hint_category">Select a category</string>
+    <string name="hint_description_full">Describe the hazard — e.g. large pothole blocking the left lane</string>
+    <string name="label_your_location">Your Location</string>
+    <string name="location_ready">Location captured</string>
+    <string name="report_hazard_title">Report a Hazard</string>
+    <string name="label_description">Description</string>
+    <string name="locating">Getting your current location…</string>
+    <string name="location_unavailable">Couldn\'t determine your location. Please enable GPS and try again.</string>
+    <string name="error_description_required">Please describe the hazard</string>
+    <string name="error_no_location">Waiting for GPS location, please try again in a moment</string>
+    <string name="action_submit_report">Submit Report</string>
+    <string name="hazard_submitted">Thanks! Your hazard report was submitted.</string>
+    <string name="error_submit_failed">Submission failed: %1$s</string>
+
+    <string-array name="hazard_categories">
+        <item>Road Hazard</item>
+        <item>Environmental Hazard</item>
+    </string-array>
+
+    <!-- About screen: EDIT THESE before submission -->
+    <string name="about_title">About</string>
+    <string name="about_tagline">Crowdsourced hazard reporting for safer streets</string>
+    <string name="about_description">HazardWatch lets the community report and view road and environmental
+        hazards in real time. Reports are submitted by users, stored on our server, and shown as live
+        markers on the map so everyone can plan safer routes.</string>
+
+    <!-- delete the old about_members_details CDATA string, replace with: -->
+    <string name="about_team_header">Our Team</string>
+
+    <string name="member1_name">Muhammad Danial Hakim Bin Zulkifly</string>
+    <string name="member1_role">Mobile Application, Map and Markers</string>
+    <string name="member1_id">2024783709 · ICT602</string>
+
+    <string name="member2_name">Muhammad Irsyaruddin Shah Bin Abdul Halim Shah</string>
+    <string name="member2_role">Web Server-side Application</string>
+    <string name="member2_id">2024771509 · ICT602</string>
+
+    <string name="member3_name">Muhammad Adryan Al-Hafidz Bin Salehuddin</string>
+    <string name="member3_role">Video Presentation and Written Report</string>
+    <string name="member3_id">2025302591 · ICT602</string>
+
+    <string name="about_links_header">Project Links</string>
+    <string name="action_view_source">View source on GitHub</string>
+
+    <string name="about_github_url">https://github.com/hakimdanialz-create</string>
+    <string name="about_copyright">© 2026 HazardWatch Group. All rights reserved.\nDeveloped for ICT602 Mobile Technology.</string>
+
+</resources>

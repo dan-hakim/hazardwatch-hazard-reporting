@@ -1,0 +1,22 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // hazards collection: anyone can read (map needs to display all markers)
+    // and anyone can create a new report (crowdsourcing, no login required).
+    // Reports can never be edited or deleted from the client, only added,
+    // which keeps the crowdsourced data trustworthy.
+    match /hazards/{hazardId} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasAll(
+                        ['reporterName', 'category', 'description', 'latitude', 'longitude']
+                      )
+                    && request.resource.data.category in ['Road Hazard', 'Environmental Hazard']
+                    && request.resource.data.description is string
+                    && request.resource.data.description.size() > 0
+                    && request.resource.data.description.size() < 1000;
+      allow update, delete: if false; // reports are immutable once submitted
+    }
+  }
+}

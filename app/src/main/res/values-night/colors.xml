@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#0D47A1</color>
+    <color name="colorPrimaryDark">#08306B</color>
+    <color name="colorAccent">#FFA040</color>
+    <color name="colorBackground">#121212</color>
+    <color name="colorSurface">#1E1E1E</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorRoadHazard">#FFA040</color>
+    <color name="colorEnvironmentalHazard">#4FC3F7</color>
+    <color name="avatar1">#5C9CE6</color>
+    <color name="avatar2">#FFA040</color>
+    <color name="avatar3">#66BB6A</color>
+    <color name="dividerColor">#33FFFFFF</color>
+</resources>

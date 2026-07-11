@@ -5,10 +5,6 @@ import android.content.SharedPreferences;
 
 import androidx.appcompat.app.AppCompatDelegate;
 
-/**
- * Applies the user's saved Day/Night theme preference on app start,
- * satisfying the "Day/Night themes support" rubric item.
- */
 public class HazardApplication extends Application {
 
     public static final String PREFS_NAME = "hazard_app_prefs";

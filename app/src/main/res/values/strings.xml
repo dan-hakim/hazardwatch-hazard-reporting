@@ -35,14 +35,13 @@
         <item>Environmental Hazard</item>
     </string-array>
 
-    <!-- About screen: EDIT THESE before submission -->
+    <!-- About screen -->
     <string name="about_title">About</string>
     <string name="about_tagline">Crowdsourced hazard reporting for safer streets</string>
     <string name="about_description">HazardWatch lets the community report and view road and environmental
         hazards in real time. Reports are submitted by users, stored on our server, and shown as live
         markers on the map so everyone can plan safer routes.</string>
 
-    <!-- delete the old about_members_details CDATA string, replace with: -->
     <string name="about_team_header">Our Team</string>
 
     <string name="member1_name">Muhammad Danial Hakim Bin Zulkifly</string>
@@ -60,7 +59,7 @@
     <string name="about_links_header">Project Links</string>
     <string name="action_view_source">View source on GitHub</string>
 
-    <string name="about_github_url">https://github.com/hakimdanialz-create</string>
-    <string name="about_copyright">© 2026 HazardWatch Group. All rights reserved.\nDeveloped for ICT602 Mobile Technology.</string>
+    <string name="about_github_url">https://github.com/hakimdanialz-create/ICT602_Group_Project_HazardWatch</string>
+    <string name="about_copyright">© 2026 HazardWatch Group. All rights reserved.\nDeveloped for ICT602 Mobile Technology Group Project.</string>
 
 </resources>

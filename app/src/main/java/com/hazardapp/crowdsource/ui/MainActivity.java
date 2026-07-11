@@ -66,7 +66,6 @@ public class MainActivity extends AppCompatActivity implements OnMapReadyCallbac
     private ListenerRegistration hazardListener;
     private final Map<String, Marker> markerMap = new HashMap<>();
 
-    // Custom per-category marker icons (rendered once and reused for every marker)
     private BitmapDescriptor roadHazardIcon;
     private BitmapDescriptor environmentalHazardIcon;
 
@@ -217,7 +216,6 @@ public class MainActivity extends AppCompatActivity implements OnMapReadyCallbac
         }
     }
 
-    /** Live updates: markers are pulled from Firestore, never hard-coded in the app. */
     private void subscribeToHazardMarkers() {
         hazardListener = hazardRepository.listenForHazards(new HazardRepository.HazardListListener() {
             @Override

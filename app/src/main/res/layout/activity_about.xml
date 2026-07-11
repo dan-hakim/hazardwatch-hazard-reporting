@@ -113,7 +113,7 @@
                 android:paddingHorizontal="24dp"
                 android:paddingTop="12dp">
 
-                <!-- Member card template x3 -->
+                <!-- Member card -->
                 <com.google.android.material.card.MaterialCardView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -320,10 +320,6 @@
                         </LinearLayout>
                     </LinearLayout>
                 </com.google.android.material.card.MaterialCardView>
-
-                <!-- Repeat the block above two more times, swapping:
-                     bg_avatar_1 -> bg_avatar_2 / bg_avatar_3
-                     member1_*   -> member2_* / member3_*           -->
 
             </LinearLayout>
 

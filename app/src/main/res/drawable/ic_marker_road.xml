@@ -3,15 +3,12 @@
     android:height="48dp"
     android:viewportWidth="48"
     android:viewportHeight="48">
-    <!-- Pin body -->
     <path
         android:fillColor="#FF6F00"
         android:pathData="M24,4 C14,4 6,12 6,22 C6,36 24,46 24,46 C24,46 42,36 42,22 C42,12 34,4 24,4 Z"/>
-    <!-- White inner circle, centered on the pin's actual bulb (24,19) -->
     <path
         android:fillColor="#FFFFFF"
         android:pathData="M24,19 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0"/>
-    <!-- Warning triangle, sized and centered to sit fully inside the white circle -->
     <path
         android:fillColor="#FF6F00"
         android:pathData="M24,11 L31,25 L17,25 Z"/>

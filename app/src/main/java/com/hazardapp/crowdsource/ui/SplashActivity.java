@@ -27,7 +27,6 @@ public class SplashActivity extends AppCompatActivity {
         View tagline = findViewById(R.id.splashTagline);
         View progress = findViewById(R.id.splashProgress);
 
-        // Set starting state for the entrance animation
         iconCard.setScaleX(0.6f);
         iconCard.setScaleY(0.6f);
         iconCard.setAlpha(0f);

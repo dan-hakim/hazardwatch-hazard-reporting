@@ -14,7 +14,6 @@
         android:theme="@style/Theme.HazardApp"
         android:supportsRtl="true">
 
-        <!-- TODO: Replace with your own Google Maps API key (Google Cloud Console) -->
         <meta-data
             android:name="com.google.android.geo.API_KEY"
             android:value="AIzaSyAG0iXd_lxtsogO0670HLs64qAo0B3bfrY" />

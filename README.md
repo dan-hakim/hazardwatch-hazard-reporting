@@ -41,11 +41,3 @@ Reports can be created and read, but not edited or deleted from the app or dashb
 5. Deploy the rules in `firebase/firestore.rules`.
 6. Replace `firebaseConfig` in `firebase/webdashboard/index.html` with your own.
 7. Run the app, and open `index.html` in a browser for the dashboard.
-
-## Team
-
-| Member | Role |
-|---|---|
-| Muhammad Danial Hakim Bin Zulkifly | Mobile application, map and markers |
-| Muhammad Irsyaruddin Shah Bin Abdul Halim Shah | Web server-side application |
-| Muhammad Adryan Al-Hafidz Bin Salehuddin | Video presentation and written report |

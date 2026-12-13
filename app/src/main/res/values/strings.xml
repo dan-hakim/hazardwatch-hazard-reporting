@@ -59,7 +59,7 @@
     <string name="about_links_header">Project Links</string>
     <string name="action_view_source">View source on GitHub</string>
 
-    <string name="about_github_url">https://github.com/hakimdanialz-create/ICT602_Group_Project_HazardWatch</string>
+    <string name="about_github_url">https://github.com/dan-hakim/hazardwatch-hazard-reporting</string>
     <string name="about_copyright">© 2026 HazardWatch Group. All rights reserved.\nDeveloped for ICT602 Mobile Technology Group Project.</string>
 
 </resources>
